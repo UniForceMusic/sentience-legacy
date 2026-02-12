@@ -21,6 +21,8 @@ trait Insert
     {
         $this->insert();
 
+        echo 'Insert with last id called';
+
         return $this->database->getLastInsertedId($primaryKey);
     }
 
